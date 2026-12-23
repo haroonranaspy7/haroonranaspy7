@@ -1,75 +1,30 @@
-<h1 align="center">Hi there, I'm Rana Muhammad Haroon 👋</h1>
+<!-- Animated Wave Header -->
 <p align="center">
-  <b>Software Engineering Student | DevOps & Cloud-Native Enthusiast | Full-Stack Builder</b><br>
-  📍 Lahore, Pakistan &nbsp;•&nbsp; Building SaaS utilities, automating workflows, and contributing to open source.
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Rana%20Muhammad%20Haroon&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=38&desc=DevOps%20%7C%20Cloud-Native%20%7C%20Full-Stack%20Builder&descAlignY=62&descSize=18" />
 </p>
 
+<!-- Typing Animation -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/rana-muhammad-haroon-29017128a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:haroonrana1029@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/haroonranaspy7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+production+SaaS+on+AWS+%26+Docker;Contributing+to+CNCF+%2F+Meshery+Open+Source;Automating+CI%2FCD+%26+Linux+Infrastructure;Software+Engineering+Student+from+Lahore,+PK" alt="Typing SVG" />
+  </a>
 </p>
 
----
-
-### 🧑‍💻 About Me
-- 🎓 Pursuing a **B.S. in Software Engineering** at Virtual University of Pakistan.
-- 📜 Certified in **IBM DevOps and Software Engineering Professional Certificate** (Coursera).
-- 🌱 Currently diving into **Kubernetes**, **Helm**, **CI/CD (GitHub Actions)**, and open-source contributions in the **CNCF Meshery** community.
-- ⚙️ I enjoy deploying self-hosted infrastructure, writing automation scripts, and building practical web utilities.
-- 💼 Open to full-time **DevOps, QA, and Operations Support** roles as well as freelance automation & deployment projects.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-**DevOps, Cloud & OS**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![AWS Lightsail](https://img.shields.io/badge/AWS_Lightsail-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Languages & Frameworks**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**Databases**
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[TenderWatch](https://tenderwatch.pk)** | Live B2B procurement & tender aggregation SaaS platform for Pakistan with automated email/WhatsApp alert workers. *(Private repo)* | Next.js, TypeScript, SQLite, Docker, AWS Lightsail |
-| **[OfferCheck](https://offercheck.store)** | Multi-country net-income and essential expense calculator utility with SEO-indexed blog content. *(Private repo)* | Web Utility, SEO, Multi-country Logic |
-| **Linux Backup Automation** | Scheduled shell-scripting backup utility built during the IBM DevOps certification. | Linux, Bash, Cron |
-| **AI Emotion Detection App** | Web application deploying Python-based emotion detection behind a Flask API. | Python, Flask, AI |
-
----
-
-### 📊 GitHub Stats
-
+<!-- Social Badges -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=haroonranaspy7&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=haroonranaspy7&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <a href="https://www.linkedin.com/in/rana-muhammad-haroon-29017128a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:haroonrana1029@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://tenderwatch.pk"><img src="https://img.shields.io/badge/TenderWatch.pk-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="TenderWatch" /></a>
+  <a href="https://offercheck.store"><img src="https://img.shields.io/badge/OfferCheck.store-1E293B?style=for-the-badge&logo=google-chrome&logoColor=10B981" alt="OfferCheck" /></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=haroonranaspy7&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+<br/>
 
----
-
-<p align="center">
-  <i>Always learning, always shipping. Feel free to reach out if you'd like to collaborate on DevOps, CI/CD, or open-source projects!</i>
-</p>
+```yaml
+# whoami.yml
+name: "Rana Muhammad Haroon"
+location: "Lahore, Pakistan"
+education: "B.S. Software Engineering @ Virtual University of Pakistan"
+certification: "IBM DevOps & Software Engineering Professional Certificate"
+open_source: "CNCF Meshery (CI/CD, Helm, Testing)"
+availability: "Open to DevOps, QA, Ops Support roles & freelance automation"
